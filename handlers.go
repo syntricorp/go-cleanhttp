@@ -1,3 +1,6 @@
+// Copyright (c) SyntriCorp, Inc.
+// SPDX-License-Identifier: MPL-2.0
+
 package cleanhttp
 
 import (
@@ -42,7 +45,5 @@ func PrintablePathCheckHandler(next http.Handler, input *HandlerInput) http.Hand
 				next.ServeHTTP(w, r)
 			}
 		}
-
-		return
 	})
 }
